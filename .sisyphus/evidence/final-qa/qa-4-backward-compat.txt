@@ -1,0 +1,1 @@
+OK - backward compat config loads: ollama llava:latest

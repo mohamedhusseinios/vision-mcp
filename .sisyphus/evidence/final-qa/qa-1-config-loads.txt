@@ -1,0 +1,2 @@
+ollama_cloud: api_key='YOUR_OLLAMA_CLOUD_API_KEY' base_url='https://api.ollama.com/v1'
+custom_providers: {'my_vllm': CustomProviderConfig(api_style='openai_compatible', base_url='http://localhost:8000/v1', api_key='', model='vision-model-1'), 'my_custom_vision': CustomProviderConfig(api_style='ollama', base_url='http://localhost:11434', api_key='', model='')}

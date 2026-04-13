@@ -1,0 +1,168 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776089703410,
+  "projectRoot": "/Users/mohamedabdulrahman/my-projects/vision-mcp",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1776089703397,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 5,
+      "lastAccessed": 1776090349840,
+      "type": "directory"
+    },
+    {
+      "path": ".claude/settings.json",
+      "accessCount": 4,
+      "lastAccessed": 1776090880239,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/server.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090331103,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/config.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090331509,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/image.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090331995,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/errors.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090334919,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/__init__.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090335290,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 2,
+      "lastAccessed": 1776090335532,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/base.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090338523,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/ollama.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090338802,
+      "type": "file"
+    },
+    {
+      "path": "config.yaml",
+      "accessCount": 2,
+      "lastAccessed": 1776090344741,
+      "type": "file"
+    },
+    {
+      "path": "test_tools.py",
+      "accessCount": 2,
+      "lastAccessed": 1776090345214,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 2,
+      "lastAccessed": 1776090427894,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/__init__.py",
+      "accessCount": 1,
+      "lastAccessed": 1776089732976,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1776089773055,
+      "type": "file"
+    },
+    {
+      "path": ".mcp.json",
+      "accessCount": 1,
+      "lastAccessed": 1776090262251,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/openai.py",
+      "accessCount": 1,
+      "lastAccessed": 1776090339390,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/anthropic.py",
+      "accessCount": 1,
+      "lastAccessed": 1776090343369,
+      "type": "file"
+    },
+    {
+      "path": "src/vision_mcp/providers/zhipuai.py",
+      "accessCount": 1,
+      "lastAccessed": 1776090344305,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

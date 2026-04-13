@@ -1,0 +1,1 @@
+custom config loads: PASS (exit 0)

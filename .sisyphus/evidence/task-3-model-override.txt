@@ -1,0 +1,4 @@
+ollama: PASS (model param present, default=None)
+openai: PASS (model param present, default=None)
+anthropic: PASS (model param present, default=None)
+zhipuai: PASS (model param present, default=None)

@@ -1,0 +1,1 @@
+PASS: Custom provider name 'openai' collides with a built-in provider name. Choose a different name for your custom provider.

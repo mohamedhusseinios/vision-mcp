@@ -1,0 +1,66 @@
+
+# Vision MCP Configuration
+# Supported providers: openai, anthropic, zhipuai, ollama
+provider: ollama
+
+model: llava:latest
+
+# Provider-specific settings
+providers:
+  ollama:
+    base_url: http://localhost:11434
+
+  openai:
+    api_key: YOUR_OPENAI_API_KEY
+    base_url: https://api.openai.com/v1   # override for compatible APIs
+
+  anthropic:
+    api_key: YOUR_ANTHROPIC_API_KEY
+
+  zhipuai:
+    api_key: YOUR_ZHIPUAI_API_KEY
+    base_url: https://open.bigmodel.cn/api/paas/v4
+
+  # Ollama Cloud - managed hosted Ollama service
+  # Get your API key at https://cloud.ollama.com
+  ollama_cloud:
+    api_key: eec7ac9cb1ae48d7847d9787c0338171.7VrucwGU7-MkECDEuKUIvvk2
+    base_url: https://ollama.com/api/  # default - can override for compatible services
+
+  # Custom providers for unsupported vision backends
+  # Each entry can use either "openai_compatible" or "ollama" API style
+  custom_providers:
+    # Example: OpenAI-compatible backend (vLLM, LM Studio, etc.)
+    my_vllm:
+      api_style: openai_compatible
+      base_url: http://localhost:8000/v1
+      api_key: ""                    # leave empty for local deployments
+      model: vision-model-1          # optional per-provider default model
+
+    # Example: Ollama-style backend (for custom Ollama-like servers)
+    my_custom_vision:
+      api_style: ollama
+      base_url: http://localhost:11434
+      api_key: ""
+      model: ""                      # model name (defaults to global model if empty)
+
+# Tool behavior
+tools:
+  describe_image:
+    enabled: true
+    default_detail: high        # low | high
+    # model: llava:latest      # optional: override global model for this tool
+
+  extract_ui:
+    enabled: true
+    output_format: json         # json | markdown
+    # model: gpt-4o-mini       # optional: override global model for this tool
+
+  ocr:
+    enabled: true
+    output_format: plain        # plain | structured
+    # model: llava:latest       # optional: override global model for this tool
+
+  analyze_diagram:
+    enabled: true
+    # model: moondream          # optional: override global model for this tool

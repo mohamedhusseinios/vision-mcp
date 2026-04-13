@@ -1,0 +1,3 @@
+describe_image model: gpt-4o-mini
+ocr model: moondream
+extract_ui model: None

@@ -1,0 +1,41 @@
+{
+  "active_plan": "/Users/mohamedabdulrahman/my-projects/vision-mcp/.sisyphus/plans/custom-providers-ollama-cloud.md",
+  "started_at": "2026-04-13T15:50:09.054Z",
+  "session_ids": [
+    "ses_278bb0a39ffe4sQGQ3b3F5spc2"
+  ],
+  "session_origins": {
+    "ses_278bb0a39ffe4sQGQ3b3F5spc2": "direct"
+  },
+  "plan_name": "custom-providers-ollama-cloud",
+  "agent": "atlas",
+  "task_sessions": {
+    "todo:1": {
+      "task_key": "todo:1",
+      "task_label": "1",
+      "task_title": "Config Model Updates — CustomProviderConfig, OllamaCloudConfig, per-tool model",
+      "session_id": "ses_27875ed64ffeRHE3KsiU30Oij7",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-13T15:53:29.707Z"
+    },
+    "todo:4": {
+      "task_key": "todo:4",
+      "task_label": "4",
+      "task_title": "CustomProvider Class (openai_compatible + ollama styles)",
+      "session_id": "ses_2782fce89ffeF58Q2PzD7dvm4q",
+      "agent": "Sisyphus-Junior",
+      "category": "deep",
+      "updated_at": "2026-04-13T17:15:56.118Z"
+    },
+    "final-wave:f1": {
+      "task_key": "final-wave:f1",
+      "task_label": "F1",
+      "task_title": "**Plan Compliance Audit** — `oracle`",
+      "session_id": "ses_2781a98f6ffeHbgxq2fa1mI6nm",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-13T17:34:29.635Z"
+    }
+  }
+}

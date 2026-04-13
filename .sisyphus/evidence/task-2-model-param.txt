@@ -1,0 +1,3 @@
+params: [('self', <Parameter "self">), ('image', <Parameter "image: 'ImagePayload'">), ('prompt', <Parameter "prompt: 'str'">), ('model', <Parameter "model: 'str | None' = None">)]
+model param: model: 'str | None' = None
+model default: None
