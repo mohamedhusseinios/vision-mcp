@@ -602,7 +602,7 @@ providers:
 | `ConfigError` | Something is wrong with `config.yaml` |
 
 All errors are caught by `_run()` in `server.py` and returned as strings to
-the MCP caller with a `[vision-mcp error]` prefix. The server never crashes
+the MCP caller with a `[mh-vision-mcp error]` prefix. The server never crashes
 on provider or image load failures.
 
 ---

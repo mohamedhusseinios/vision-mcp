@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 pip install -e .
 
 # Run the MCP server (stdio transport)
-vision-mcp
+mh-vision-mcp
 
 # Test tools directly without an MCP client
 python test_tools.py describe <image_source>
