@@ -1,4 +1,4 @@
-# vision-mcp
+# mh-vision-mcp
 
 Give any non-vision model the ability to see by delegating image tasks to a
 configurable vision model provider over the
@@ -83,18 +83,18 @@ pip install -e .
 ### Option B — run directly with uvx (no venv needed)
 
 ```bash
-uvx vision-mcp
+uvx mh-vision-mcp
 ```
 
 ---
 
 ## Configuration
 
-`vision-mcp` reads `config.yaml` from the current directory by default.
+`mh-vision-mcp` reads `config.yaml` from the current directory by default.
 Override the path with the `VISION_MCP_CONFIG` environment variable:
 
 ```bash
-VISION_MCP_CONFIG=/absolute/path/to/config.yaml vision-mcp
+VISION_MCP_CONFIG=/absolute/path/to/config.yaml mh-vision-mcp
 ```
 
 If no config file is found, all settings fall back to defaults
@@ -289,9 +289,9 @@ tools:
 {
   "mcpServers": {
     "vision": {
-      "command": "vision-mcp",
+      "command": "mh-vision-mcp",
       "env": {
-        "VISION_MCP_CONFIG": "/absolute/path/to/vision-mcp/config.yaml"
+        "VISION_MCP_CONFIG": "/absolute/path/to/mh-vision-mcp/config.yaml"
       }
     }
   }
@@ -305,7 +305,7 @@ tools:
   "mcpServers": {
     "vision": {
       "command": "uvx",
-      "args": ["vision-mcp"],
+      "args": ["mh-vision-mcp"],
       "env": {
         "VISION_MCP_CONFIG": "/absolute/path/to/config.yaml"
       },
@@ -321,7 +321,7 @@ tools:
 {
   "mcpServers": {
     "vision": {
-      "command": "/path/to/.venv/bin/vision-mcp",
+      "command": "/path/to/.venv/bin/mh-vision-mcp",
       "env": {
         "VISION_MCP_CONFIG": "/absolute/path/to/config.yaml"
       }
@@ -504,7 +504,7 @@ src/vision_mcp/
 
 **Provider abstraction** — `BaseVisionProvider` has a single contract: `async query(image: ImagePayload, prompt: str) → str`. Adding a new backend requires implementing only this one method and a `name` property.
 
-**Error isolation** — The `_run()` coroutine wrapper in `server.py` catches all `VisionMCPError` subclasses and unexpected exceptions and returns them as prefixed strings (`[vision-mcp error] ...`). The MCP caller always receives a string, never a crash.
+**Error isolation** — The `_run()` coroutine wrapper in `server.py` catches all `VisionMCPError` subclasses and unexpected exceptions and returns them as prefixed strings (`[mh-vision-mcp error] ...`). The MCP caller always receives a string, never a crash.
 
 **Image normalization** — `load_image()` resolves the source format in priority order: data URI → HTTP/S URL → local file path → raw base64. Every provider always receives base64-encoded bytes regardless of the original source format.
 
@@ -620,8 +620,8 @@ ruff check
 pytest
 
 # Run the server directly (stdio transport)
-vision-mcp
+mh-vision-mcp
 
 # Run with a specific config
-VISION_MCP_CONFIG=./config.yaml vision-mcp
+VISION_MCP_CONFIG=./config.yaml mh-vision-mcp
 ```

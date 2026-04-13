@@ -13,7 +13,7 @@ provider = get_provider(config)
 tools_cfg = config.tools
 
 mcp = FastMCP(
-    name="vision-mcp",
+    name="mh-vision-mcp",
     instructions=(
         f"Vision tools powered by {provider.name}. "
         "Use these tools whenever you need to read, describe, or extract "
@@ -27,9 +27,9 @@ async def _run(coro) -> str:
     try:
         return await coro
     except (ImageLoadError, ProviderError, VisionMCPError) as e:
-        return f"[vision-mcp error] {e}"
+        return f"[mh-vision-mcp error] {e}"
     except Exception as e:
-        return f"[vision-mcp unexpected error] {type(e).__name__}: {e}"
+        return f"[mh-vision-mcp unexpected error] {type(e).__name__}: {e}"
 
 
 # ── Tool 1: describe_image ─────────────────────────────────────────────────

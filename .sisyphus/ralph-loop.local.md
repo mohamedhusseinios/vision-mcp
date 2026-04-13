@@ -2,11 +2,13 @@
 active: true
 iteration: 2
 max_iterations: 500
-completion_promise: "DONE"
+completion_promise: "VERIFIED"
 initial_completion_promise: "DONE"
+verification_attempt_id: "d21c16ee-e33c-4062-8676-483c73cdedfb"
 started_at: "2026-04-13T18:00:30.384Z"
 session_id: "ses_277ff745dffeDsKG1TiMRhTgKF"
 ultrawork: true
+verification_pending: true
 strategy: "continue"
 message_count_at_start: 0
 ---

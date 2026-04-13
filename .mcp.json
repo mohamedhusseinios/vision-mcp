@@ -1,5 +1,12 @@
 {
   "mcpServers": {
+    "vision": {
+      "command": "uvx",
+      "args": [
+        "mh-vision-mcp"
+      ],
+      "type": "stdio"
+    },
     "code-review-graph": {
       "command": "uvx",
       "args": [

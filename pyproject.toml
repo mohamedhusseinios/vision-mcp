@@ -3,8 +3,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "vision-mcp"
-version = "0.2.0"
+name = "mh-vision-mcp"
+version = "0.1.0"
 description = "MCP server that delegates vision tasks to a configurable vision model"
 requires-python = ">=3.12"
 dependencies = [
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-vision-mcp = "vision_mcp.server:main"
+mh-vision-mcp = "vision_mcp.server:main"
 
 [project.optional-dependencies]
 dev = [
